@@ -498,7 +498,7 @@ function WeddingPage() {
 
   return <main>
     <Petals count={petalCount} />
-      <audio ref={audioRef} src="/music.mp3" loop preload="auto" />
+      <audio ref={audioRef} src="/shubhamanushkaweddinginvitation/music.mp3" loop preload="auto" />
 
       {entered && (
         <>
@@ -579,7 +579,7 @@ function WeddingPage() {
         <div className="door-arch-wrapper">
           {/* 1. Stationary Outer Palace Arch, Peacocks & Pillars */}
           <img
-            src="/door.jpeg"
+            src="/shubhamanushkaweddinginvitation/door.jpeg"
             alt="Shubham and Anushka wedding invitation"
             className="door-outer-frame"
           />
@@ -589,11 +589,11 @@ function WeddingPage() {
             <div className="door-inner-glow" />
 
             <div className="door-panel door-panel-left">
-              <img src="/door.jpeg" alt="" className="door-leaf-img-left" />
+              <img src="/shubhamanushkaweddinginvitation/door.jpeg" alt="" className="door-leaf-img-left" />
             </div>
 
             <div className="door-panel door-panel-right">
-              <img src="/door.jpeg" alt="" className="door-leaf-img-right" />
+              <img src="/shubhamanushkaweddinginvitation/door.jpeg" alt="" className="door-leaf-img-right" />
             </div>
           </div>
         </div>
@@ -610,7 +610,7 @@ function WeddingPage() {
           <div className="hero-image">
             {/* Day Palace */}
             <Image
-              src="/palace-lake.jpeg"
+              src="/shubhamanushkaweddinginvitation/palace-lake.jpeg"
               alt="Shubham and Anushka Palace Day"
               fill
               priority
@@ -623,7 +623,7 @@ function WeddingPage() {
 
             {/* Night Palace */}
              <Image
-              src="/palace night.jpeg"
+              src="/shubhamanushkaweddinginvitation/palace night.jpeg"
               alt="Shubham and Anushka Palace Night"
               fill
               sizes="100vw"
@@ -965,19 +965,19 @@ function WeddingPage() {
 
       <div className="story-gallery">
         <PhotoArch
-          src="/photos/photo1.jpg"
+          src="/shubhamanushkaweddinginvitation/photos/photo1.jpg"
           alt="Anushka and Shubham smiling together"
           className="reveal"
           zoom
         />
         <PhotoArch
-          src="/photos/photo2.jpg"
+          src="/shubhamanushkaweddinginvitation/photos/photo2.jpg"
           alt="The couple in traditional wedding attire"
           className="reveal gallery-tall"
           zoom
         />
         <PhotoArch
-          src="/photos/photo3.jpg"
+          src="/shubhamanushkaweddinginvitation/photos/photo3.jpg"
           alt="Shubham and Anushka, soon to be married"
           className="reveal"
           zoom
@@ -994,7 +994,7 @@ function WeddingPage() {
 
   <div className="palace-map reveal">
     <img
-      src="/photos/palace-courtyard.jpg"
+      src="/shubhamanushkaweddinginvitation/photos/palace-courtyard.jpg"
       alt="Royal Palace Courtyard Map"
       className="palace-map-bg"
     />
@@ -1168,7 +1168,7 @@ function WeddingPage() {
 
     <div className="closing-pavilion-frame">
       <img
-        src="/photos/couple-pavilion.jpg"
+        src="/shubhamanushkaweddinginvitation/photos/couple-pavilion.jpg"
         alt="Shubham and Anushka framed in the floral marble pavilion"
         className="closing-pavilion-img"
       />

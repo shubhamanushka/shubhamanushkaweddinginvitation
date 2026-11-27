@@ -534,7 +534,7 @@ function WeddingPage() {
             className="fixed bottom-6 left-6 z-50 h-12 w-12 overflow-hidden rounded-full border-2 border-[#c8a96e] shadow-lg transition-transform duration-200 hover:scale-110 active:scale-95"
           >
             <Image
-              src="/petal.jpg"
+              src="/shubhamanushkaweddinginvitation/public/petal.jpg"
               alt="Shower petals"
               width={48}
               height={48}
@@ -677,7 +677,7 @@ function WeddingPage() {
           >
             {/* Background Elephant Arch Image */}
             <Image
-              src="/date-arch.jpg"
+              src="/shubhamanushkaweddinginvitation/public/date-arch.jpg"
               alt="Save the Date — 18 February 2027"
               fill
               sizes="(max-width: 600px) 92vw, 520px"

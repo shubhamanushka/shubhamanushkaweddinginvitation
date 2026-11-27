@@ -1,5 +1,6 @@
 
 /** @type {import('next').NextConfig} */
+const repoName = 'shubhamanushkaweddinginvitation'
 const nextConfig = {
   allowedDevOrigins: ['192.168.0.159'],
    devIndicators: false,

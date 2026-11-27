@@ -27,9 +27,9 @@ import {
 
 
 const photos = {
-  anushka: '/photos/anushka.jpg',
-  shubham: '/photos/shubham.jpg',
-  photo3: '/photos/photo3.jpg',
+  anushka: '/shubhamanushkaweddinginvitation/photos/anushka.jpg',
+  shubham: '/shubhamanushkaweddinginvitation/photos/shubham.jpg',
+  photo3: '/shubhamanushkaweddinginvitation/photos/photo3.jpg',
   rose: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-11-26%20at%206.40.56%20PM-8YwCHL1f0fEm6NdQsCMSKblJoQUpQ0.jpeg',
   blue: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-11-23%20at%207.09.00%20AM-FzwsduMMBLO1o31JZojOUfxmtM7Xs6.jpeg',
 }
@@ -534,7 +534,7 @@ function WeddingPage() {
             className="fixed bottom-6 left-6 z-50 h-12 w-12 overflow-hidden rounded-full border-2 border-[#c8a96e] shadow-lg transition-transform duration-200 hover:scale-110 active:scale-95"
           >
             <Image
-              src="/shubhamanushkaweddinginvitation/public/petal.jpg"
+              src="/shubhamanushkaweddinginvitation/petal.jpg"
               alt="Shower petals"
               width={48}
               height={48}
@@ -677,7 +677,7 @@ function WeddingPage() {
           >
             {/* Background Elephant Arch Image */}
             <Image
-              src="/shubhamanushkaweddinginvitation/public/date-arch.jpg"
+              src="/shubhamanushkaweddinginvitation/date-arch.jpg"
               alt="Save the Date — 18 February 2027"
               fill
               sizes="(max-width: 600px) 92vw, 520px"
